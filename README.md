@@ -4,7 +4,7 @@ dame é um jogo de damas em react + vite + typescript.
 
 o projeto está sendo evoluído por etapas pequenas, sempre preservando o que já funciona.
 
-## estado atual
+## estado atual - https://dame-bt8u.onrender.com/
 
 hoje o projeto já tem:
 
